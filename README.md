@@ -33,6 +33,12 @@
 
 <div align="center">
 
+<img src="https://komarev.com/ghpvc/?username=sergey-sokulsky-dev&style=flat-square&color=8A2BE2&label=PROFILE+VIEWS" alt="Profile views" />
+
+</div>
+
+<div align="center">
+
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&duration=3000&pause=1800&color=FF00FF&center=true&vCenter=true&random=false&width=600&lines=WE+SEARCH+FOR+MEANING+IN+CODE;LIFE+IS+A+COMPLEX+ALGORITHM;TO+EXIST+IS+TO+EVOLVE;FREEDOM+BEYOND+DIGITAL+BOUNDARIES" alt="Animated text" />
 
 </div>
