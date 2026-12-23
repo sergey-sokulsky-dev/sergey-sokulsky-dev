@@ -39,27 +39,6 @@
 
 <div align="center">
 
-<img
-  height="165"
-  src="https://github-readme-stats.vercel.app/api?username=sergey-sokulsky-dev&show_icons=true&hide_border=true&bg_color=00000000&title_color=8A2BE2&icon_color=8A2BE2&text_color=999999"
-  alt="GitHub Stats"
-/>
-
-</div>
-
-
-<div align="center">
-
-<img
-  height="165"
-  src="https://streak-stats.demolab.com?user=sergey-sokulsky-dev&hide_border=true&background=00000000&ring=8A2BE2&fire=8A2BE2&currStreakLabel=8A2BE2"
-  alt="GitHub Streak Stats"
-/>
-
-</div>
-
-<div align="center">
-
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=27&duration=3000&pause=1800&color=FF00FF&center=true&vCenter=true&random=false&width=600&lines=WE+SEARCH+FOR+MEANING+IN+CODE;LIFE+IS+A+COMPLEX+ALGORITHM;TO+EXIST+IS+TO+EVOLVE;FREEDOM+BEYOND+DIGITAL+BOUNDARIES" alt="Animated text" />
 
 </div>
