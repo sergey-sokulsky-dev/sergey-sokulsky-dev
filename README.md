@@ -26,7 +26,7 @@
 <div align="center">
 
 <!-- JOURNEY-COUNTER:START -->
-![Days in Motion](https://img.shields.io/badge/DAYS_IN_MOTION-DAY_3-8A2BE2?style=flat-square)
+![Days in Motion](https://img.shields.io/badge/DAYS_IN_MOTION-DAY_4-8A2BE2?style=flat-square)
 <!-- JOURNEY-COUNTER:END -->
 
 </div>
